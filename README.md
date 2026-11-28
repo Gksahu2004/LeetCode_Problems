@@ -166,6 +166,7 @@
 | [3898-find-the-degree-of-each-vertex](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3903-smallest-stable-index-i](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3903-smallest-stable-index-i) |
 | [3917-count-indices-with-opposite-parity](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3917-count-indices-with-opposite-parity) |
+| [3921-score-validator](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3925-concatenate-array-with-reverse) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/4014-minimum-total-price-after-applying-discounts) |
 | [4020-elevator-requests-i](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/4020-elevator-requests-i) |
@@ -370,6 +371,7 @@
 | [3838-weighted-word-mapping](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
+| [3921-score-validator](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3921-score-validator) |
 ## Stack
 |  |
 | ------- |
@@ -432,6 +434,7 @@
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3838-weighted-word-mapping](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3838-weighted-word-mapping) |
 | [3894-traffic-signal-color](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
+| [3921-score-validator](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3925-concatenate-array-with-reverse) |
 | [3959-check-good-integer](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3959-check-good-integer) |
 | [4020-elevator-requests-i](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/4020-elevator-requests-i) |
