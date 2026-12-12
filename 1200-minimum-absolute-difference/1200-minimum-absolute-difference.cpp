@@ -14,7 +14,7 @@ public:
 
         // return vec;
 
-        map<int, vector<vector<int>>> mpp;
+        unordered_map<int, vector<vector<int>>> mpp;
         int size = arr.size();
         int diff = 2000000;
         sort(arr.begin(), arr.end());
