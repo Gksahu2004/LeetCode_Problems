@@ -30,6 +30,7 @@
 | [0561-array-partition](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0561-array-partition) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0704-binary-search](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0704-binary-search) |
+| [0766-toeplitz-matrix](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0766-toeplitz-matrix) |
 | [0804-unique-morse-code-words](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0804-unique-morse-code-words) |
 | [0832-flipping-an-image](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0867-transpose-matrix) |
@@ -469,6 +470,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0048-rotate-image) |
+| [0766-toeplitz-matrix](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
