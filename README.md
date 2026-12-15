@@ -390,6 +390,7 @@
 | [3120-count-the-number-of-special-characters-i](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3146-permutation-difference-between-two-strings](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3146-permutation-difference-between-two-strings) |
 | [3174-clear-digits](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3174-clear-digits) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3248-snake-in-matrix](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3248-snake-in-matrix) |
 | [3280-convert-date-to-binary](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3498-reverse-degree-of-a-string) |
@@ -550,6 +551,7 @@
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Divide and Conquer
 |  |
@@ -686,6 +688,7 @@
 | [0047-permutations-ii](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0047-permutations-ii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Graph Theory
 |  |
 | ------- |
