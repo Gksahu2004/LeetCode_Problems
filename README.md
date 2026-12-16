@@ -12,6 +12,7 @@
 | [0046-permutations](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0118-pascals-triangle) |
@@ -440,6 +441,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0412-fizz-buzz) |
 | [0832-flipping-an-image](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0832-flipping-an-image) |
@@ -482,6 +484,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0054-spiral-matrix) |
 | [0766-toeplitz-matrix](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Gksahu2004/LeetCode_Problems/tree/master/0867-transpose-matrix) |
