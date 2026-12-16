@@ -51,13 +51,28 @@ public:
                 }
             }
         }
-        for(int j = 1; j<col; j++){
-            if(matrix[0][0] == 0){
+        // do not do this
+        // for(int j = 1; j<col; j++){
+        //     if(matrix[0][0] == 0){
+        //         matrix[0][j] = 0;
+        //     }
+        // }
+        // instead do this
+        if(matrix[0][0] == 0){
+            for(int j = 1; j<col; j++){
                 matrix[0][j] = 0;
             }
         }
-        for(int i = 0; i<row; i++){
-            if(zerozero == 0){
+
+        // similarly do not do this
+        // for(int i = 0; i<row; i++){
+        //     if(zerozero == 0){
+        //         matrix[i][0] = 0;
+        //     }
+        // }
+        // instead do this
+        if(zerozero == 0){
+            for(int i = 0; i<row; i++){
                 matrix[i][0] = 0;
             }
         }
